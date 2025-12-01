@@ -1,0 +1,14 @@
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\bin\Debug\net10.0\ATMProje.exe
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\bin\Debug\net10.0\ATMProje.deps.json
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\bin\Debug\net10.0\ATMProje.runtimeconfig.json
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\bin\Debug\net10.0\ATMProje.dll
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\bin\Debug\net10.0\ATMProje.pdb
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.AssemblyInfoInputs.cache
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.AssemblyInfo.cs
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.csproj.CoreCompileInputs.cache
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.dll
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\refint\ATMProje.dll
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.pdb
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ATMProje.genruntimeconfig.cache
+C:\Users\adymn\OneDrive\Masaüstü\ATMSimülasyon\ATMProje\obj\Debug\net10.0\ref\ATMProje.dll
